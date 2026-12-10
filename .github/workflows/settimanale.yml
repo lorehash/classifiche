@@ -1,0 +1,35 @@
+# Una volta a settimana aggiorna classifiche.tsv (vedi aggiorna.py).
+# Si puo' anche far partire a mano: scheda Actions → «Classifiche settimanali» → Run workflow.
+name: Classifiche settimanali
+
+on:
+  schedule:
+    - cron: "0 6 * * 3"   # ogni mercoledi' alle 6:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scarica le classifiche
+        env:
+          API_KEY: ${{ secrets.API_KEY }}
+          SERVIZIO: ${{ vars.SERVIZIO }}
+        run: python aggiorna.py
+
+      - name: Salva il file se e' cambiato
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add classifiche.tsv
+          git diff --cached --quiet || git commit -m "classifiche della settimana"
+          git push
