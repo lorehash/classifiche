@@ -1,61 +1,61 @@
-# classifiche 2026-12-16
-it	film	1	2026	Bad Day
-it	film	2	2026	Proxies	En nombre de otro	In nome di altri
-it	film	3	2025	How to Train Your Dragon	Dragon Trainer
-it	film	4	2026	Permafrost
-it	film	5	1995	Devil in a Blue Dress	Il diavolo in blu
-it	film	6	2015	Krampus	Krampus - Natale non è sempre Natale
-it	film	7	2026	In a Holidaze
-it	film	8	2018	The Grinch	Il Grinch
-it	film	9	2022	The Lost City
-it	film	10	2025	The Friend	L'amico fedele
+# classifiche 2026-12-23
+it	film	1	2026	Give Me Some Sugah
+it	film	2	2026	The Champs	Campioni
+it	film	3	2025	Mission: Impossible - The Final Reckoning
+it	film	4	2026	Proxies	En nombre de otro	In nome di altri
+it	film	5	2026	Ray Gunn
+it	film	6	2026	Bad Day
+it	film	7	2018	The Grinch	Il Grinch
+it	film	8	2021	Dune
+it	film	9	2027	The Chosen Crucifixion
+it	film	10	2018	The Legend of the Christmas Witch	La befana vien di notte	La Befana vien di notte
 it	serie	1	2026	The Murder of JonBenét Ramsey
-it	serie	2	2026	Pride and Prejudice	Orgoglio e pregiudizio
-it	serie	3	2026	Trinity
-it	serie	4	1993	Raw	WWE Raw
-it	serie	5	2026	ChiaroScuro
+it	serie	2	2026	Hide and See!	Sonra Gözler Görür
+it	serie	3	1993	Raw	WWE Raw
+it	serie	4	2024	The Cage	La Cage	La gabbia
+it	serie	5	2026	Pride and Prejudice	Orgoglio e pregiudizio
 it	serie	6	2022	FROM	From
-it	serie	7	2023	Will Trent
-it	serie	8	2026	The Body
-gb	film	1	2004	The Polar Express
-gb	film	2	2026	Bad Day
-gb	film	3	2018	The Grinch
-gb	film	4	2026	In a Holidaze
-gb	film	5	2021	Nobody
+it	serie	7	2026	Unaccustomed Earth
+it	serie	8	2026	Trinity
+it	serie	9	2026	ChiaroScuro
+gb	film	1	2018	The Grinch
+gb	film	2	2004	The Polar Express
+gb	film	3	2026	Give Me Some Sugah
+gb	film	4	2026	A Deadly Affair: The Pamela Smart Story
+gb	film	5	2026	Ray Gunn
 gb	film	6	2003	Love Actually
-gb	film	7	2006	The Holiday
-gb	film	8	2024	The Watchers
-gb	film	9	2025	Dog Man
-gb	film	10	2000	How the Grinch Stole Christmas
-gb	serie	1	2026	The Murder of JonBenét Ramsey
-gb	serie	2	2026	Pride and Prejudice
-gb	serie	3	1993	Raw	WWE Raw
+gb	film	7	2000	How the Grinch Stole Christmas
+gb	film	8	2026	Bad Day
+gb	film	9	2018	The Christmas Chronicles
+gb	film	10	2009	Nativity!
+gb	serie	1	1993	Raw	WWE Raw
+gb	serie	2	2026	The Murder of JonBenét Ramsey
+gb	serie	3	2026	Pride and Prejudice
 gb	serie	4	2025	The Hunting Wives
 gb	serie	5	2026	Trinity
-gb	serie	6	2019	Selling Sunset
+gb	serie	6	2014	Happy Valley
 gb	serie	7	2022	FROM	From
-gb	serie	8	2024	Black Doves
-gb	serie	9	2026	The Body
-gb	serie	10	2026	The Trials of Karen Read
+gb	serie	8	2024	Cold Case: Who Killed JonBenét Ramsey
+gb	serie	9	2024	Black Doves
 es	film	1	2026	Proxies	En nombre de otro
-es	film	2	2026	Bad Day	Un mal día
-es	film	3	2026	Permafrost
-es	film	4	1995	Devil in a Blue Dress
-es	film	5	2022	The Lost City	La ciudad perdida
+es	film	2	2026	Give Me Some Sugah
+es	film	3	2025	Mission: Impossible - The Final Reckoning
+es	film	4	2026	Ray Gunn
+es	film	5	2025	One Battle After Another	Una batalla tras otra
 es	film	6	2018	The Grinch	El Grinch
-es	film	7	2026	In a Holidaze
-es	film	8	2021	Nobody
-es	film	9	2017	The Shack	La cabaña
-es	film	10	2015	Krampus
-es	serie	1	2026	The Murder of JonBenét Ramsey
-es	serie	2	2026	Trinity
-es	serie	3	2026	Pride and Prejudice
-es	serie	4	2026	Murder in Galicia	El crimen de Pazos
-es	serie	5	2026	The December Breeze	En diciembre llegaban las brisas
-es	serie	6	2026	Welcome to El Bulli	Gènesi
-es	serie	7	2026	The Riot	Bunt
-es	serie	8	2016	The Embassy	La embajada
-es	serie	9	2026	The Body
+es	film	7	2026	Bad Day	Un mal día
+es	film	8	2026	Crappy Birthday to You	Felicidades
+es	film	9	2026	A Deadly Affair: The Pamela Smart Story
+es	film	10	2026	Permafrost
+es	serie	1	2023	Between Lands	Entre tierras
+es	serie	2	2026	The Murder of JonBenét Ramsey
+es	serie	3	2026	Hide and See!	Sonra Gözler Görür
+es	serie	4	2026	Beyond Society	Más allá de la sociedad
+es	serie	5	2024	The Cage	La Cage
+es	serie	6	2023	Lawmen: Bass Reeves
+es	serie	7	2016	The Embassy	La embajada
+es	serie	8	2026	Murder in Galicia	El crimen de Pazos
+es	serie	9	2026	Trinity
 fr	film	1	2021	Nobody
 fr	film	2	2026	In a Holidaze
 fr	film	3	2025	Materialists
@@ -64,104 +64,104 @@ fr	film	5	2025	Nobody 2
 fr	film	6	2023	Suddenly	Soudain seuls
 fr	film	7	2005	Constantine
 fr	film	8	2026	Steps	Sœurs de sort
-fr	serie	1	2026	The Murder of JonBenét Ramsey
-fr	serie	2	2026	Trinity
-fr	serie	3	2026	Pride and Prejudice	Orgueil et Préjugés
-fr	serie	4	2022	FROM	From
-fr	serie	5	2026	The December Breeze	En diciembre llegaban las brisas
-fr	serie	6	2025	The Hunting Wives
-fr	serie	7	2020	All the Way Up	Validé
-fr	serie	8	1993	Raw
-fr	serie	9	2026	The Riot	Bunt
-de	film	1	2026	Bad Day
-de	film	2	2026	Proxies	En nombre de otro
-de	film	3	2026	Permafrost
-de	film	4	2026	Die Ältern
-de	film	5	2026	Spider-Man: Brand New Day
-de	film	6	2026	In a Holidaze
-de	film	7	2015	Krampus
-de	film	8	2018	The Grinch	Der Grinch
-de	film	9	2026	Guarding Stars
-de	film	10	2026	The Christmas Switch	Bara till jul	Nur bis Weihnachten
+fr	serie	1	2024	The Cage	La Cage
+fr	serie	2	2026	Hide and See!	Sonra Gözler Görür
+fr	serie	3	2026	The Murder of JonBenét Ramsey
+fr	serie	4	1993	Raw
+fr	serie	5	2022	FROM	From
+fr	serie	6	2026	Unaccustomed Earth
+fr	serie	7	2026	Trinity
+fr	serie	8	2023	Between Lands	Entre tierras
+de	film	1	2026	Proxies	En nombre de otro	Im Namen der Anderen
+de	film	2	2026	Give Me Some Sugah
+de	film	3	2025	Mission: Impossible - The Final Reckoning	Mission: Impossible – The Final Reckoning
+de	film	4	2026	Insidious: Out of the Further
+de	film	5	2026	Bad Day
+de	film	6	2018	The Grinch	Der Grinch
+de	film	7	2026	Ray Gunn
+de	film	8	2023	Kandahar
+de	film	9	2026	Spider-Man: Brand New Day
+de	film	10	2026	Die Ältern
 de	serie	1	2026	The Murder of JonBenét Ramsey
-de	serie	2	2026	Pride and Prejudice
-de	serie	3	2026	Trinity
-de	serie	4	2022	FROM	From
-de	serie	5	2026	The Body
-de	serie	6	2026	The Riot	Bunt
-de	serie	7	2019	Selling Sunset
-de	serie	8	2026	Alicia's Law	La ley de Alicia
+de	serie	2	2026	Hide and See!	Sonra Gözler Görür
+de	serie	3	2024	The Cage	La Cage
+de	serie	4	2026	Trinity
+de	serie	5	2026	Pride and Prejudice
+de	serie	6	2022	FROM	From
+de	serie	7	2025	The Åre Murders	Åremorden
+de	serie	8	2026	Unaccustomed Earth
+de	serie	9	2026	The Body
 rs	film	1	2026	Proxies	En nombre de otro
-rs	film	2	2026	Bad Day
-rs	film	3	2018	The Grinch	Гринч (филм)
-rs	film	4	2022	The Lost City	Изгубљени град
-rs	film	5	2021	Nobody	Нико
-rs	film	6	2026	Permafrost
-rs	film	7	1995	Devil in a Blue Dress	Ђаво у плавој хаљини	Đavo u plavoj haljini
-rs	film	8	2026	In a Holidaze
-rs	film	9	2026	Guarding Stars
-rs	film	10	2015	Krampus	Крампус (филм)
+rs	film	2	2026	Give Me Some Sugah
+rs	film	3	2026	Bad Day
+rs	film	4	2025	Mission: Impossible - The Final Reckoning	Немогућа мисија: Одмазда — Други део
+rs	film	5	2018	The Grinch	Гринч (филм)
+rs	film	6	2026	Ray Gunn
+rs	film	7	2027	The Chosen Crucifixion
+rs	film	8	2021	Dune	Дина
+rs	film	9	2026	Permafrost
+rs	film	10	2026	A Deadly Affair: The Pamela Smart Story
 rs	serie	1	2026	The Murder of JonBenét Ramsey
-rs	serie	2	2026	Pride and Prejudice
-rs	serie	3	2026	Trinity
-rs	serie	4	2026	The Body
-rs	serie	5	2026	The December Breeze	En diciembre llegaban las brisas
-rs	serie	6	2021	Lupin	Липен (ТВ серија)
-rs	serie	7	2026	The Riot	Bunt
-rs	serie	8	2026	Salish's 12 Games of Christmas
-in	film	1	2026	Prahaar: The Untold Story of Ujjwal Nikam	प्रहार: दी अनटोल्ड स्टोरी ऑफ़ उज्ज्वल निकम
-in	film	2	2026	John Doe
-in	film	3	2026	Scene	சீன்
-in	film	4	2026	DNK	డీఎన్‌కే
-in	film	5	2026	Bouma	ഭൗമ
-in	film	6	2026	Proxies	En nombre de otro
-in	film	7	2026	Drishyam: The Conclusion	दृश्यम: आखिरी हिस्सा
-in	film	8	2026	Bad Day
-in	film	9	2026	Aadarsha Kutumbam House No 47	Aadarsha Kutumbam House No 47 - AK47
-in	film	10	2026	Spider-Man: Brand New Day	स्पाइडर-मैन: ब्रैंड न्यू डे
-in	serie	1	2026	O Saathi Re	ओ साथी रे
-in	serie	2	1993	Raw	WWE रॉ
-in	serie	3	2024	The Great Indian Kapil Show	द ग्रेट इंडियन कपिल शो
-in	serie	4	2026	Chaalchitro: The Ekchala Murders	চালচিত্র: The Ekchala Murders
-in	serie	5	2026	Trinity
-in	serie	6	2026	Akka	அக்கா
-in	serie	7	2022	FROM
+rs	serie	2	2026	Hide and See!	Sonra Gözler Görür
+rs	serie	3	2026	Unaccustomed Earth
+rs	serie	4	2022	Maestro in Blue	Maestro
+rs	serie	5	2024	The Cage	La Cage
+rs	serie	6	2021	The Innocent	El inocente
+rs	serie	7	2026	Trinity
+rs	serie	8	2026	The Body
+rs	serie	9	2026	Pride and Prejudice
+in	film	1	2026	O.M: Operation Mole	ஓ.ம்: ஆபரேஷன் மோல்
+in	film	2	2026	Udta Teer	उड़ता तीर
+in	film	3	2026	Chor Nikal Ke Bhaga 2	चोर निकल के भागा २
+in	film	4	2026	Prahaar: The Untold Story of Ujjwal Nikam	प्रहार: दी अनटोल्ड स्टोरी ऑफ़ उज्ज्वल निकम
+in	film	5	2026	John Doe
+in	film	6	2026	Scene	சீன்
+in	film	7	2026	ENE Repeat	ఈNఈ Repeat
+in	film	8	2026	Proxies	En nombre de otro
+in	film	9	2026	Drishyam: The Conclusion	दृश्यम: आखिरी हिस्सा
+in	serie	1	1993	Raw	WWE रॉ
+in	serie	2	2026	Unaccustomed Earth
+in	serie	3	2026	O Saathi Re	ओ साथी रे
+in	serie	4	2024	The Great Indian Kapil Show	द ग्रेट इंडियन कपिल शो
+in	serie	5	2026	Akka	அக்கா
+in	serie	6	2022	FROM
+in	serie	7	2026	Trinity
 in	serie	8	2021	Dhindora	ढिंडोरा	ढिंढोरा
-in	serie	9	2023	Lioness
-vn	film	1	2026	Bad Day
-vn	film	2	2026	Spider-Man: Brand New Day	Người Nhện: Khởi đầu mới
-vn	film	3	2026	V	空枪
-vn	film	4	2026	Proxies	En nombre de otro
-vn	film	5	2021	Nobody
-vn	film	6	2026	Bunny!!	Thỏ Ơi!!	Thỏ ơi!!
-vn	film	7	2015	Run All Night	Tẩu thoát trong đêm
-vn	film	8	2026	Steps
-vn	film	9	2003	Uptown Girls
-vn	film	10	2024	Mai
+in	serie	9	2026	Tantara	천천히 강렬하게
+vn	film	1	2026	Proxies	En nombre de otro
+vn	film	2	2021	Dune	Dune: Hành tinh cát
+vn	film	3	2026	Insidious: Out of the Further	Quỷ quyệt: Ranh giới vô định
+vn	film	4	2026	KungFu (International Cut)	功夫
+vn	film	5	2026	Spider-Man: Brand New Day	Người Nhện: Khởi đầu mới
+vn	film	6	2025	Novocaine	Anh không đau
+vn	film	7	2025	Superman
+vn	film	8	2026	Ray Gunn
+vn	film	9	2026	Confessions of a Shaman	คำสารภาพของหมอผี
+vn	film	10	2026	V	空枪
 vn	serie	1	2026	Tantara	천천히 강렬하게
 vn	serie	2	2026	100 Days of Deception	100일의 거짓말
 vn	serie	3	2023	Lioness
 vn	serie	4	2026	Doctor X: Mafia in White	닥터X: 하얀 마피아의 시대
 vn	serie	5	2026	Can This Love Be Translated?	이 사랑 통역 되나요?	Tình Yêu Này Phiên Dịch Được Chăng?
-vn	serie	6	2026	Empress of Flames	เพลิงพระนาง
+vn	serie	6	2023	The Apothecary Diaries	薬屋のひとりごと
 vn	serie	7	2026	Dead-End Job	꿀알바	Việc ma, lương quái
-vn	serie	8	2023	The Apothecary Diaries	薬屋のひとりごと
+vn	serie	8	2026	Quiztopia	国民クイズ
 vn	serie	9	2022	FROM
-sa	film	1	2026	Bad Day
+sa	film	1	2026	Give Me Some Sugah
 sa	film	2	2026	Proxies	En nombre de otro	بالوكالة
-sa	film	3	2021	Nobody	لا أحد
-sa	film	4	2025	Death of a Unicorn	موت وحيد القرن
-sa	film	5	2003	Uptown Girls	فتيات المدينة الراقية
-sa	film	6	2026	7 Dogs	7 كلاب	الكلاب السبعة
-sa	film	7	1995	Devil in a Blue Dress
-sa	film	8	2024	Tarot	التارو
-sa	film	9	2022	The Lost City	المدينة المفقودة
-sa	film	10	2026	Steps
-sa	serie	1	2023	Lioness	العمليات الخاصة: لبؤة
-sa	serie	2	2026	The Murder of JonBenét Ramsey
-sa	serie	3	1993	Raw	دبليو دبليو إي راو
+sa	film	3	2024	Bad Boys: Ride or Die	فتيان أشقياء: اركب أو مت
+sa	film	4	2026	Bad Day
+sa	film	5	2022	Barbarian	بربري
+sa	film	6	2025	Mission: Impossible - The Final Reckoning	مهمة مستحيلة: الحساب النهائي
+sa	film	7	2026	Ray Gunn	راي غان
+sa	film	8	2026	Chor Nikal Ke Bhaga 2	चोर निकल के भागा २
+sa	film	9	2026	Udta Teer	उड़ता तीर
+sa	film	10	2026	KungFu (International Cut)	功夫
+sa	serie	1	1993	Raw	دبليو دبليو إي راو
+sa	serie	2	2023	Lioness	العمليات الخاصة: لبؤة
+sa	serie	3	2026	The Murder of JonBenét Ramsey
 sa	serie	4	2026	Tantara	천천히 강렬하게	ثمن الأضواء
 sa	serie	5	2026	Trinity	مشروع ترينيتي
-sa	serie	6	2026	Pride and Prejudice	كبرياء وتحامل
-sa	serie	7	2026	The Riot	Bunt
+sa	serie	6	2026	The Jinn Wedding	عرس الجن
+sa	serie	7	2026	Hide and See!	Sonra Gözler Görür
 sa	serie	8	2026	100 Days of Deception	100일의 거짓말	مئة يوم من الخداع
